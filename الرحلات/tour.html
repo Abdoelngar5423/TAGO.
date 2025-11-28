@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الرحلات</title>
+    <link rel="icon" href="imgs/logo-2.png" />
+    <!-- normalize file for css -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- font awesome file-->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstarap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- main file for css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-light bg-light shadow-sm">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <!-- Logo -->
+          <a class="navbar-brand" href="#">
+            <img src="imgs/logo-2.png" alt="Logo" width="130" loading="lazy" />
+          </a>
+          <!-- Menu Button -->
+          <button
+            class="btn"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#tagoMenu"
+          >
+            <i class="fa-solid fa-bars fa-2xl"></i>
+          </button>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+      <!-- Offcanvas MENU from LEFT -->
+      <div class="offcanvas offcanvas-start" id="tagoMenu">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">القائمة</h5>
+          <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <!-- Links -->
+          <ul class="navbar-nav gap-2">
+            <li>
+              <a class="nav-link" href="../index.html" target="_blank"
+                >الرئيسية</a
+              >
+            </li>
+            <li>
+              <a
+                class="nav-link"
+                href="../تواصل معنا/index.html"
+                target="_blank"
+                >تواصل معنا</a
+              >
+            </li>
+          </ul>
+          <hr />
+          <!-- Login Buttons -->
+          <div class="login-btns d-flex flex-column gap-2 mt-3">
+            <button onclick="window.location.href='../تسجيل الدخول/index.html'">
+              تسجيل الدخول
+            </button>
+            <button onclick="window.location.href='../إنشاء حساب/index.html'">
+              إنشاء حساب
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="trip-filter py-4">
+        <div class="container">
+          <h3 class="mb-4 text-center fw-bold">ابحث عن رحلتك</h3>
+          <form class="row g-3">
+            <div class="col-md-3">
+              <label class="form-label">مكان الانطلاق</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="مثال: مدينة نصر"
+              />
+            </div>
+
+            <div class="col-md-3">
+              <label class="form-label">الوجهة</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="مثال: المعادي"
+              />
+            </div>
+
+            <div class="col-md-2">
+              <label class="form-label">نوع العربية</label>
+              <select class="form-select">
+                <option selected>اختر...</option>
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Van</option>
+              </select>
+            </div>
+
+            <div class="col-md-2">
+              <label class="form-label">السعر</label>
+              <select class="form-select">
+                <option selected>الكل</option>
+                <option>منخفض</option>
+                <option>متوسط</option>
+                <option>مرتفع</option>
+              </select>
+            </div>
+
+            <div class="col-md-2 d-flex align-items-end">
+              <button class="btn btn-primary w-100 fw-bold">بحث</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="trips" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-4">الرحلات المتاحة</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-1.png"
+                  class="card-img-top"
+                  alt="سيارة سيدان"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">سيدان</h5>
+                  <p class="card-text">السائق: أحمد طارق ⭐⭐⭐⭐☆</p>
+                  <p class="fw-bold">السعر: 120 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-2.png"
+                  class="card-img-top"
+                  alt="سيارة SUV"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">SUV</h5>
+                  <p class="card-text">السائق: مروة سامي ⭐⭐⭐⭐⭐</p>
+                  <p class="fw-bold">السعر: 180 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-3.png"
+                  class="card-img-top"
+                  alt="سيارة هاتشباك"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">هاتشباك</h5>
+                  <p class="card-text">السائق: كريم علي ⭐⭐⭐⭐☆</p>
+                  <p class="fw-bold">السعر: 90 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-1.png"
+                  class="card-img-top"
+                  alt="سيارة سيدان"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">سيدان</h5>
+                  <p class="card-text">السائق: أحمد طارق ⭐⭐⭐⭐☆</p>
+                  <p class="fw-bold">السعر: 120 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-2.png"
+                  class="card-img-top"
+                  alt="سيارة SUV"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">SUV</h5>
+                  <p class="card-text">السائق: مروة سامي ⭐⭐⭐⭐⭐</p>
+                  <p class="fw-bold">السعر: 180 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <img
+                  src="imgs/car-3.png
+          "
+                  class="card-img-top"
+                  alt="سيارة هاتشباك"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">هاتشباك</h5>
+                  <p class="card-text">السائق: كريم علي ⭐⭐⭐⭐☆</p>
+                  <p class="fw-bold">السعر: 90 جنيه</p>
+                  <button class="btn btn-primary w-100">احجز الآن</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="features" class="py-5" style="background-color: #f2f4f7">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold" style="color: #1e90ff">مميزات خدمة TAGO</h2>
+            <p class="text-muted">اكتشف لماذا مستخدمينا يثقون بنا كل يوم</p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Feature 1 -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <i
+                      class="bi bi-speedometer2"
+                      style="font-size: 2.5rem; color: #ffa500"
+                    ></i>
+                  </div>
+                  <h5 class="card-title fw-bold">رحلات سريعة وسهلة</h5>
+                  <p class="card-text text-muted">
+                    اطلب رحلتك بضغطة زر، وحدد موقعك بسهولة وأمان.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <i
+                      class="bi bi-shield-check"
+                      style="font-size: 2.5rem; color: #28a745"
+                    ></i>
+                  </div>
+                  <h5 class="card-title fw-bold">أمان كامل</h5>
+                  <p class="card-text text-muted">
+                    بيانات السائق واضحة، زر طوارئ متاح لكل رحلة.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <i
+                      class="bi bi-currency-dollar"
+                      style="font-size: 2.5rem; color: #1e90ff"
+                    ></i>
+                  </div>
+                  <h5 class="card-title fw-bold">أسعار واضحة ومنافسة</h5>
+                  <p class="card-text text-muted">
+                    بدون رسوم مخفية، الأسعار واضحة قبل الرحلة.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <i
+                      class="bi bi-star"
+                      style="font-size: 2.5rem; color: #ff8c00"
+                    ></i>
+                  </div>
+                  <h5 class="card-title fw-bold">سائقين موثوقين</h5>
+                  <p class="card-text text-muted">
+                    تقييمات حقيقية ومتابعة مستمرة للسائقين.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="mb-3">
+                    <i
+                      class="bi bi-gift"
+                      style="font-size: 2.5rem; color: #ff8c00"
+                    ></i>
+                  </div>
+                  <h5 class="card-title fw-bold">نقاط ومكافآت</h5>
+                  <p class="card-text text-muted">
+                    اكسب نقاط على كل رحلة واستبدلها بالمكافآت.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-5">ماذا يقول عملاؤنا عن TAGO</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm p-3">
+                <img
+                  src="imgs/client-1.png"
+                  class="rounded-circle mb-3 mx-auto"
+                  alt="عميل 1"
+                  width="100"
+                  height="100"
+                />
+                <p class="lead fst-italic">
+                  "تجربة رائعة! TAGO سهلت عليّ التنقل اليومي بشكل كبير."
+                </p>
+                <h5>أحمد سامي</h5>
+                <small>مهندس</small>
+                <div class="text-warning mt-2">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm p-3">
+                <img
+                  src="imgs/client-2.png"
+                  class="rounded-circle mb-3 mx-auto"
+                  alt="عميل 2"
+                  width="100"
+                  height="100"
+                />
+                <p class="lead fst-italic">
+                  "سائقين محترفين وأسعار ممتازة. أنصح الجميع باستخدام TAGO."
+                </p>
+                <h5>منى خالد</h5>
+                <small>موظفة</small>
+                <div class="text-warning mt-2">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 text-center border-0 shadow-sm p-3">
+                <img
+                  src="imgs/client-3.png"
+                  class="rounded-circle mb-3 mx-auto"
+                  alt="عميل 3"
+                  width="100"
+                  height="100"
+                />
+                <p class="lead fst-italic">
+                  "أفضل تطبيق تنقّل استخدمته. الخدمة ممتازة والدعم سريع."
+                </p>
+                <h5>خالد محمود</h5>
+                <small>طالب</small>
+                <div class="text-warning mt-2">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="map-section" class="py-5" style="background-color: #f2f4f7">
+        <div class="container">
+          <div class="row text-center mb-4">
+            <div class="col">
+              <h2 class="fw-bold">مواقعنا</h2>
+              <p class="text-muted">
+                تغطي TAGO جميع المدن الكبرى لتوصيل رحلاتك بسهولة وأمان
+              </p>
+            </div>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-10">
+              <div
+                id="map"
+                style="
+                  width: 100%;
+                  height: 400px;
+                  background-image: url(imgs/map.png);
+                  background-size: cover;
+                  border-radius: 10px;
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-dark text-light pt-5 pb-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">TAGO</h5>
+            <p>TAGO توصل رحلتك بسهولة وأمان، في أي وقت وأي مكان.</p>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">روابط سريعة</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="../index.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="tour.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >الرحلات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/تواصل معنا/index.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">تواصل معنا</h5>
+            <p>الهاتف: +20 123 456 789</p>
+            <p>البريد: info@tago.com</p>
+            <div>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-twitter"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-light" />
+        <div class="text-center">
+          <p class="mb-0">© 2025 TAGO. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

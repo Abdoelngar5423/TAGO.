@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا</title>
+    <link rel="icon" href="imgs/logo-2.png" />
+    <!-- normalize file for css -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- font awesome file-->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstarap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- main file for css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-light bg-light shadow-sm">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <!-- Logo -->
+          <a class="navbar-brand" href="#">
+            <img src="imgs/logo-2.png" alt="Logo" width="130" loading="lazy" />
+          </a>
+          <!-- Menu Button -->
+          <button
+            class="btn"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#tagoMenu"
+          >
+            <i class="fa-solid fa-bars fa-2xl"></i>
+          </button>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+      <div class="offcanvas offcanvas-start" id="tagoMenu">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">القائمة</h5>
+          <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav gap-2">
+            <li>
+              <a class="nav-link" href="../index.html" target="_blank"
+                >الرئيسية</a
+              >
+            </li>
+            <li>
+              <a class="nav-link" href="../الرحلات/tour.html" target="_blank"
+                >الرحلات</a
+              >
+            </li>
+          </ul>
+          <hr />
+          <div class="login-btns d-flex flex-column gap-2 mt-3">
+            <button onclick="window.location.href='../تسجيل الدخول/index.html'">
+              تسجيل الدخول
+            </button>
+            <button onclick="window.location.href='../إنشاء حساب/index.html'">
+              إنشاء حساب
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="contact-page py-5" style="background-color: #f2f4f7">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold" style="color: #1e90ff">تواصل معنا</h2>
+            <p class="text-muted">
+              نحن هنا للإجابة على استفساراتك ومساعدتك في أي وقت
+            </p>
+          </div>
+
+          <div class="row g-5">
+            <div class="col-lg-6">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">الاسم الكامل</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="أدخل اسمك"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label"
+                    >البريد الإلكتروني</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="example@mail.com"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="phone" class="form-label">رقم الهاتف</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phone"
+                    placeholder="01012345678"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">الرسالة</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    placeholder="اكتب رسالتك هنا..."
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary px-4 py-2"
+                  style="background-color: #1e90ff; border: none"
+                >
+                  أرسل الرسالة
+                </button>
+              </form>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="mb-4">
+                <h5 class="fw-bold" style="color: #1e90ff">معلومات التواصل</h5>
+                <p><strong>الهاتف:</strong> 0123456789</p>
+                <p><strong>البريد الإلكتروني:</strong> info@tago.com</p>
+                <p><strong>ساعات العمل:</strong> السبت - الخميس | 9 ص - 6 م</p>
+              </div>
+
+              <div class="map-responsive mb-3">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13814.115083281784!2d31.2357!3d30.0444!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjkiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sar!2seg!4v1700000000000
+"
+                  width="100%"
+                  height="300"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <div class="social-icons mt-3">
+                <a
+                  href="#"
+                  class="me-3 text-decoration-none"
+                  style="color: #1e90ff"
+                  ><i class="fab fa-facebook fa-lg"></i
+                ></a>
+                <a
+                  href="#"
+                  class="me-3 text-decoration-none"
+                  style="color: #1e90ff"
+                  ><i class="fab fa-instagram fa-lg"></i
+                ></a>
+                <a
+                  href="#"
+                  class="me-3 text-decoration-none"
+                  style="color: #1e90ff"
+                  ><i class="fab fa-twitter fa-lg"></i
+                ></a>
+                <a href="#" class="text-decoration-none" style="color: #1e90ff"
+                  ><i class="fab fa-whatsapp fa-lg"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-dark text-light pt-5 pb-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">TAGO</h5>
+            <p>TAGO توصل رحلتك بسهولة وأمان، في أي وقت وأي مكان.</p>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">روابط سريعة</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="../index.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../الرحلات/tour.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >الرحلات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html"
+                  class="text-light text-decoration-none"
+                  target="_blank"
+                  >تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="fw-bold">تواصل معنا</h5>
+            <p>الهاتف: +20 123 456 789</p>
+            <p>البريد: info@tago.com</p>
+            <div>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="text-light me-2"
+                ><i class="bi bi-twitter"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-light" />
+        <div class="text-center">
+          <p class="mb-0">© 2025 TAGO. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAGO</title>
+    <link rel="icon" href="imgs/logo-2.png" />
+    <!-- normalize file for css -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- font awesome file-->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstarap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- main file for css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-light bg-light shadow-sm">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <!-- Logo -->
+          <a class="navbar-brand" href="#">
+            <img src="imgs/logo-2.png" alt="Logo" width="130" loading="lazy" />
+          </a>
+          <!-- Menu Button -->
+          <button
+            class="btn"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#tagoMenu"
+          >
+            <i class="fa-solid fa-bars fa-2xl"></i>
+          </button>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+      <!-- Offcanvas MENU from LEFT -->
+      <div class="offcanvas offcanvas-start" id="tagoMenu">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">القائمة</h5>
+          <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <!-- Links -->
+          <ul class="navbar-nav gap-2">
+            <li><a class="nav-link" href="index.html" target="_blank">الرئيسية</a></li>
+            <li><a class="nav-link" href="الرحلات/tour.html" target="_blank">الرحلات</a></li>
+            <li><a class="nav-link" href="تواصل معنا/index.html" target="_blank">تواصل معنا</a></li>
+          </ul>
+          <hr />
+          <!-- Login Buttons -->
+          <div class="login-btns d-flex flex-column gap-2 mt-3">
+            <button onclick="window.location.href='./تسجيل الدخول/index.html'">تسجيل الدخول</button>
+            <button onclick="window.location.href='./إنشاء حساب/index.html'">إنشاء حساب</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="landing">
+        <div
+          id="carouselExampleCaptions"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="imgs/landing-1.png" class="d-block w-100" alt="landing-1" loading="lazy"/>
+              <div class="carousel-caption d-none d-md-block">
+                <h5>ابدأ رحلتك مع TAGO</h5>
+                <p>
+                  تجربة نقل آمنة، سريعة، ومريحة في أي وقت… اختار وجهتك وسيب
+                  الباقي علينا.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="imgs/landing-2.png" class="d-block w-100" alt="landing-2" loading="lazy"/>
+              <div class="carousel-caption d-none d-md-block">
+                <h5>سيارات حديثة وسائقين موثوقين</h5>
+                <p>
+                  أسطول سيارات مجهّز بالكامل، وسائقين مدربين لضمان أفضل رحلة
+                  ممكنة ليك.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="imgs/landing-3.png" class="d-block w-100" alt="landing-3" loading="lazy"/>
+              <div class="carousel-caption d-none d-md-block">
+                <h5>TAGO دايمًا جنبك</h5>
+                <p>احجز رحلتك بسهولة، ووصلك لأي مكان بدون تعقيد أو تأخير.</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      <section class="about">
+        <div class="page">
+          <img src="imgs/logo-2.png" alt="TAGO LOGO" class="title" />
+          <div class="text">
+            <p>
+              TAGO هو تطبيق يساعدك على التنقل بسهولة وأمان، مع سيارات حديثة
+              وسائقين موثوقين. صمّمنا التطبيق ليقدّم تجربة سلسة للمستخدمين، مع
+              واجهة بسيطة وجذابة، وخيارات متنوعة تلبي احتياجاتك اليومية للرحلات.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="services">
+        <div class="page">
+          <h2 class="title">الخدمات التي نقدمها؟</h2>
+          <div class="srv">
+            <div class="box">
+              <h3>رحلات التنقل اليومية</h3>
+              <ul>
+                <li>سيارات حديثة وسائقين موثوقين.</li>
+                <li>حجز سريع بضغطة زر.</li>
+                <li>أسعار شفافة وواضحة.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>توصيل الطلبات</h3>
+              <ul>
+                <li>توصيل سريع وآمن للطرود والطلبات الصغيرة.</li>
+                <li>متابعة الطلب في الوقت الفعلي.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>خدمات الشركات</h3>
+              <ul>
+                <li>حجز رحلات للموظفين أو الاجتماعات.</li>
+                <li>تقارير وسجلات رحلات للشركات.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>خيارات متنوعة للرحلات</h3>
+              <ul>
+                <li>رحلات فاخرة، اقتصادية، أو مشاركة مع آخرين.</li>
+                <li>إمكانية اختيار السيارة حسب الرغبة.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>الأمان والراحة</h3>
+              <ul>
+                <li>مشاركة موقع الرحلة مع أصدقاء.</li>
+                <li>زر طوارئ مباشر في التطبيق.</li>
+                <li>تقييم السائق بعد الرحلة.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>مكافآت ونقاط</h3>
+              <ul>
+                <li>كسب نقاط على كل رحلة.</li>
+                <li>خصومات أو عروض خاصة للمستخدمين الدائمين.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">TAGO</h5>
+        <p>TAGO توصل رحلتك بسهولة وأمان، في أي وقت وأي مكان.</p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">روابط سريعة</h5>
+        <ul class="list-unstyled">
+          <li><a href="../index.html" class="text-light text-decoration-none" target="_blank">الرئيسية</a></li>
+          <li><a href="./الرحلات/tour.html" class="text-light text-decoration-none" target="_blank">الرحلات</a></li>
+          <li><a href="تواصل معنا/index.html" class="text-light text-decoration-none" target="_blank">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">تواصل معنا</h5>
+        <p>الهاتف: +20 123 456 789</p>
+        <p>البريد: info@tago.com</p>
+        <div>
+          <a href="#" class="text-light me-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light me-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light me-2"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="text-center">
+      <p class="mb-0">© 2025 TAGO. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

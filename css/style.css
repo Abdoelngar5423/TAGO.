@@ -1,0 +1,167 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+:root {
+  --mainColor: #1e90ff;
+  --hoverColor: #ff8c00;
+  --bgColor: #0a1a3f;
+  --whiteColor: #ffff;
+  --light: #f2f4f7;
+  /* Text */
+  --mainText: #111111;
+  --grayText: #6e6e6e;
+}
+
+/* As A Glopal Rules */
+.page {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .page {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .page {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .page {
+    width: 1170px;
+  }
+}
+/* As A Glopal Rules */
+/* ============================================> Start Nav Bar <====================================*/
+.offcanvas-title {
+  color: var(--bgColor);
+  font-weight: bold;
+}
+.nav-link {
+  display: block;
+  font-weight: bold;
+  color: var(--mainColor);
+}
+.nav-link:hover {
+  color: var(--hoverColor);
+}
+.login-btns button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 3px solid var(--hoverColor);
+  background-color: transparent;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.login-btns button:hover {
+  background-color: var(--hoverColor);
+  border: 3px solid var(--mainColor);
+  color: var(--bgColor);
+}
+/* ============================================> End Nav Bar <====================================== */
+
+/* ============================================> Start Landing <====================================== */
+.carousel-item img {
+  height: 100vh;    
+  object-fit: cover;
+}
+/* ============================================> End Landing <====================================== */
+
+/* ============================================> Start About <====================================== */
+.about {
+  text-align: center;
+  padding-bottom: 50px;
+  background-image: url(../imgs/pattern_landig.png);
+}
+.about .title {
+  width: 250px;
+}
+.about .text p {
+  font-size: 25px;
+  line-height: 1.7;
+  font-weight: bold;
+  color: var(--mainColor);
+}
+.about .text p::selection {
+  background-color: var(--mainColor);
+  color: var(--whiteColor);
+}
+@media (max-width: 767px) {
+  .about .text p {
+    font-size: 20px;
+  }
+}
+/* ============================================> End About <====================================== */
+
+/* ============================================> Start Services <====================================== */
+.services {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  text-align: center;
+  /* background-color: var(--light); */
+  background-image: url(../imgs/srv.png);
+  background-size: cover;
+}
+.services .title {
+  color: var(--whiteColor);
+  font-weight: bold;
+}
+.services .srv {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  margin-top: 50px;
+  gap: 20px;
+}
+.services .srv .box {
+  background-color: var(--mainColor);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 7px var(--mainColor);
+  transition: 0.3s;
+}
+.services .srv .box:hover {
+  background-color: var(--hoverColor);
+  box-shadow: 0 0 7px var(--hoverColor);
+}
+.services .srv .box h3 {
+  color: var(--whiteColor);
+  font-weight: bold;
+}
+.services .srv .box ul {
+  margin-top: 30px;
+  color: var(--whiteColor);
+  text-align: center;
+}
+.services .srv .box:hover h3, 
+.services .srv .box:hover ul {
+  color: var(--bgColor);
+}
+.services .srv .box ul li {
+  margin-top: 15px;
+}
+
+/* ============================================> End Services <====================================== */
+
